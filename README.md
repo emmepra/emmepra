@@ -1,7 +1,7 @@
 # Matteo Prandi
 
-CTO at [Icaro Lab](https://github.com/icaro-lab), working across AI safety,
-model evaluation, and research engineering.
+CTO at [Icaro Foundation](https://github.com/icaro-lab), working across
+AI safety, model evaluation, and research engineering.
 
 I build infrastructure for studying how AI models and agents behave in
 practice: their capabilities, failure modes, interactions, and effects on
